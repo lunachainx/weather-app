@@ -1,0 +1,51 @@
+.app {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.app h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.error {
+  color: #e74c3c;
+  text-align: center;
+  padding: 10px;
+  background: #ffeaea;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* 새로고침 버튼 (터치하기 쉽게 높이 44px 이상) */
+.refresh-button {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  background-color: #4a90d9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.refresh-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* 위치를 못 가져왔을 때 안내 문구 */
+.notice {
+  color: #8a6d3b;
+  text-align: center;
+  padding: 10px;
+  background: #fcf8e3;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}

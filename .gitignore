@@ -1,0 +1,28 @@
+# 의존성 (npm install로 다시 받을 수 있으니 올리지 않는다)
+node_modules/
+
+# 빌드 결과물
+dist/
+dist-ssr/
+
+# 환경변수 (API 키가 들어 있음 — 절대 올리지 않는다)
+.env
+.env.*
+!.env.example
+
+# 운영체제/에디터 파일
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# 로그
+*.log
+npm-debug.log*
+
+# Claude Code 관련 파일 (AI 작업용 규칙·스킬·개인 설정 — 저장소에는 올리지 않음)
+# 내 컴퓨터에는 그대로 남아 있어서 Claude Code는 계속 읽는다
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+skills-to-move/

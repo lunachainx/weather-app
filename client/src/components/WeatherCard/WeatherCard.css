@@ -1,0 +1,62 @@
+.weather-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 24px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.weather-card h2 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.weather-card img {
+  width: 100px;
+  height: 100px;
+}
+
+.weather-card .temperature {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.weather-card .description {
+  font-size: 18px;
+  margin: 10px 0;
+  text-transform: capitalize;
+}
+
+.weather-card .details {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* 날씨 이모지 */
+.weather-card .emoji {
+  font-size: 56px;
+  line-height: 1.2;
+  margin: 0 0 8px;
+}
+
+/* 작은 화면에서는 상세 정보가 줄바꿈되도록 */
+.weather-card .details {
+  flex-wrap: wrap;
+}
+
+/* 관측 시각, 격자 정보 */
+.weather-card .base-time {
+  margin: 16px 0 0;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* 카드 안 문단은 줄 높이를 글자 크기에 비례하게 (기본 index.css의 고정 줄 높이 때문에 큰 글자가 겹치는 문제 방지) */
+.weather-card p {
+  line-height: 1.2;
+}

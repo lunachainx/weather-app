@@ -1,0 +1,23 @@
+{
+  // TypeScript 설정 (Java로 치면 컴파일러 옵션)
+  // Vite가 실제 변환을 하고, tsc는 타입 검사만 한다 (noEmit)
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+
+    // 타입 검사만 하고 파일은 만들지 않는다
+    "noEmit": true,
+    "skipLibCheck": true,
+
+    // 엄격 모드: null 가능성, 암묵적 any 등을 모두 검사
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src", "vite.config.ts"]
+}

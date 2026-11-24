@@ -1,0 +1,57 @@
+/* 옷차림 카드 전체 */
+.outfit-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  margin-top: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  color: #333;
+}
+
+.outfit-card h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+  color: #555;
+}
+
+/* 로직 작성 전 안내 문구 */
+.outfit-empty {
+  margin: 0;
+  font-size: 14px;
+  color: #999;
+}
+
+/* 추천 옷 태그 */
+.outfit-clothes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.outfit-clothes li {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #4c51bf;
+  font-size: 15px;
+}
+
+/* 추가 안내 */
+.outfit-tips {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  font-size: 14px;
+}
+
+.outfit-tips li {
+  padding: 8px 0;
+  border-top: 1px solid #eee;
+}
+
+.outfit-tips li:first-child {
+  border-top: none;
+}
