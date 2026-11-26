@@ -7,6 +7,11 @@ import weatherKmaRoutes from './routes/weatherKma';
 const app = express();
 const PORT = Number(process.env.PORT) || 5000;
 
+// 기상청 인증키 누락 경고
+if (!process.env.WEATHER_HUB_SERVICE_KEY) {
+  console.warn('⚠️  WEATHER_HUB_SERVICE_KEY가 없습니다. server/.env를 확인하세요.');
+}
+
 app.use(cors());
 app.use(express.json());
 
